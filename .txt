@@ -1,0 +1,5 @@
+agent.env
+__pycache__/
+*.pyc
+.DS_Store
+water_data.csv   # 模拟数据可忽略，也可包含
