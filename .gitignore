@@ -1,6 +1,4 @@
 agent.env
-__pycache__/
-*.pyc
-.DS_Store
 water_data.csv
 charts/
+.gradio/
